@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Anjo do Volume</string>
+    <string name="notification_channel_id">volume_guardian_channel</string>
+    <string name="notification_channel_name">Proteção de Volume</string>
+    <string name="notification_channel_desc">Mantém o monitoramento de volume ativo em segundo plano.</string>
+    <string name="boot_fallback_channel_id">volume_guardian_boot_alert</string>
+    <string name="boot_fallback_channel_name">Alertas de Inicialização</string>
+</resources>

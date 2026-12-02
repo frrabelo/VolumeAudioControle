@@ -1,0 +1,10 @@
+<resources>
+    <color name="brand_primary">#1565C0</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#D6E3FF</color>
+    <color name="brand_secondary">#006A6A</color>
+    <color name="status_ok">#1B873F</color>
+    <color name="status_warn">#B25E09</color>
+    <color name="status_off">#6E7781</color>
+    <color name="ic_launcher_background">#1565C0</color>
+</resources>
